@@ -6,13 +6,14 @@
 
 # NOM DE RUTES
 ## A DISSENYAR:
-Principal: /
-Post: /submissions/id
-Reply: /comments/id/newreply (FORM)
+- Principal: /
+- Post: /submissions/id
+- Reply: /comments/id/newreply (FORM)
 
 ## PER DEFECTE:
-Users: /users
-Users (new): /users/new
+- Users: /users
+- Users (new): /users/new
+- Users edit: /users/id/edit
 
 # ENTITATS DE LA BASE DE DADES
 
