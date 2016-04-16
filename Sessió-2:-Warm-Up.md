@@ -27,20 +27,17 @@
 ## SUBMISSIONS:
 
 - title : String
-- author : String
 - isUrl : Boolean
 - url : String
 - user : User [FK]
 
 ## COMMENTS:
 
-- author : String
 - content : String
 - user : User [FK]
 
 ## REPLIES
 
-- author : String
 - content : String
 - user : User [FK]
 - comment : Comment [FK]
