@@ -8,7 +8,7 @@
 ## A DISSENYAR:
 - Principal: /
 - Post: /submissions/id
-- Reply: /comments/id/newreply (FORM)
+- Reply: /comments/id/new_reply (FORM)
 
 ## PER DEFECTE:
 - Users: /users
