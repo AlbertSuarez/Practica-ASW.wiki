@@ -14,11 +14,14 @@
 - Users: /users
 - Users (new): /users/new
 - Users edit: /users/id/edit
+- Submissions : /submissions
+- Submissions (new) : /submissions/new
 
 # ENTITATS DE LA BASE DE DADES
 
 ## USERS:
 
+- id : integer
 - name : String
 - about : String
 - email : String
@@ -26,10 +29,11 @@
 
 ## SUBMISSIONS:
 
+- id : integer
 - title : String
 - isUrl : Boolean
 - url : String
-- user : User [FK]
+- user_id : integer [FK]
 
 ## COMMENTS:
 
