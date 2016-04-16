@@ -31,7 +31,6 @@
 
 - id : integer
 - title : String
-- isUrl : Boolean
 - url : String
 - user_id : integer [FK]
 
