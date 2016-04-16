@@ -36,12 +36,14 @@
 
 ## COMMENTS:
 
+- id : integer
 - content : String
 - submission : Submission [FK]
 - user : User [FK]
 
 ## REPLIES
 
+- id : integer
 - content : String
 - user : User [FK]
 - comment : Comment [FK]
