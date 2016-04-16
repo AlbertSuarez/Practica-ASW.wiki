@@ -13,3 +13,13 @@ Reply: /comments/id/newreply (FORM)
 ## PER DEFECTE:
 Users: /users
 Users (new): /users/new
+
+# ENTITATS DE LA BASE DE DADES
+
+## USERS:
+
+## SUBMISSIONS:
+
+## COMMENTS:
+
+## REPLIES
