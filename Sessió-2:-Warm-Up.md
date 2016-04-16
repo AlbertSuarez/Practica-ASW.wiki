@@ -37,6 +37,7 @@
 ## COMMENTS:
 
 - content : String
+- submission : Submission [FK]
 - user : User [FK]
 
 ## REPLIES
