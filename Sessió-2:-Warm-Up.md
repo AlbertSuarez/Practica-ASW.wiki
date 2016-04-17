@@ -1,7 +1,7 @@
 # TASKS FOR THE NEXT WEEK:
 - Crear les taules de la Base de Dades (4 entitats). -> Aleix
 - Dissenyar pàgina principal. -> Albert
-- Dissenyar la pàgina d'un post on hi haurà comentaris predefinits.
+- Dissenyar la pàgina d'un post on hi haurà comentaris predefinits. -> Víctor
 - Dissenyar la pàgina per a poder fer un reply d'un comentari. -> Oriol
 
 # NOM DE RUTES
