@@ -6,7 +6,7 @@ Then just type:
 
 ActiveRecord::Migration.drop_table(:NameTable)
 
-#IF CONSOLE DOESN'T WORKS
+#IF CONSOLE DOESN'T WORK
 
 rake rails:update:bin
 
@@ -17,3 +17,7 @@ rake db:drop # to drop database
 rake db:create # to create same database
 
 rake db:migrate # to migrate the data.
+
+# Google authentication with RoR
+
+https://richonrails.com/articles/google-authentication-in-ruby-on-rails
