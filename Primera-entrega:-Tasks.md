@@ -8,10 +8,10 @@
 
 # REPARTIMENT
 
-1+5: Aleix
-3: Oriol
-4: Victor
-6: Albert
+- 1+5: Aleix
+- 3: Oriol
+- 4: Victor
+- 6: Albert
 
 # QUAN S'HA DE LLIURAR?
 
