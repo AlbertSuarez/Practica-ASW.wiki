@@ -1,10 +1,17 @@
 # TASKS FOR THE NEXT WEEK:
-- Publicació de submissions: Domain + Views (Considerem que hi ha dos tipus de subm: URLs o Preguntes) xxxxx
-- Fer comentaris sobre submissions. ✓✓✓✓✓
-- Votar submissions i comentaris (replies): Domain + Views xxxxx
-- Registre / Login: S'ha de fer respecte gems (Google, Twitter, GitHub...): Domain + Views xxxxx
-- Veure i editar perfils d'usuari: Views xxxxx
-- Llistar submissions de tipus Pregunta (de més recents a més antic): Views xxxxx
+- 1. Publicació de submissions: Domain + Views (Considerem que hi ha dos tipus de subm: URLs o Preguntes) xx
+- 2. Fer comentaris sobre submissions. ✓✓✓✓✓
+- 3. Votar submissions i comentaris (replies): Domain + Views xxxxx
+- 4. Registre / Login: S'ha de fer respecte gems (Google, Twitter, GitHub...): Domain + Views xxxxx
+- 5. Veure i editar perfils d'usuari: Views xxxxx
+- 6. Llistar submissions de tipus Pregunta (de més recents a més antic): Views xxxxx
+
+# REPARTIMENT
+
+1+5: Aleix
+3: Oriol
+4: Victor
+6: Albert
 
 # QUAN S'HA DE LLIURAR?
 
