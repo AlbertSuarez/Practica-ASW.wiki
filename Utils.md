@@ -21,3 +21,9 @@ rake db:migrate # to migrate the data.
 # Google authentication with RoR
 
 https://richonrails.com/articles/google-authentication-in-ruby-on-rails
+
+# Votes
+
+https://github.com/ryanto/acts_as_votable
+
+https://github.com/bouchard/thumbs_up
