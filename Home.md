@@ -1,5 +1,3 @@
-Welcome to the Practica-ASW wiki!
+#Welcome to the Practica-ASW wiki!
 
-web:
-
-http://enigmatic-dusk-22745.herokuapp.com/
+[Heroku Web](http://enigmatic-dusk-22745.herokuapp.com/)
