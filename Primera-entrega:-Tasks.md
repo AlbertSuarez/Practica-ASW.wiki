@@ -5,6 +5,7 @@
 - 4. Registre / Login: S'ha de fer respecte gems (Google, Twitter, GitHub...): Domain + Views xxxxx
 - 5. Veure i editar perfils d'usuari: Views xxxxx
 - 6. Llistar submissions de tipus Pregunta (de més recents a més antic): Views xxxxx
+  - He considerat que una submission de tipus pregunta és una submissions amb la "url" buida.
 
 # REPARTIMENT
 
