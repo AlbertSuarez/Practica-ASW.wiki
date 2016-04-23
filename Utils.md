@@ -6,6 +6,18 @@ Then just type:
 
 ActiveRecord::Migration.drop_table(:NameTable)
 
+# INSERT VALUES MANUALLY
+
+$cd db
+
+$sqlite3
+
+>.open development.sqlite3
+
+>insert into users values (1,'name','about','email','pass',10,10,'provider','uid','auth',10);
+
+>select * from users;
+
 #IF CONSOLE DOESN'T WORK
 
 rake rails:update:bin
