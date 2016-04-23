@@ -32,6 +32,7 @@
 - id : integer
 - title : String
 - url : String
+- text : String
 - user_id : integer [FK]
 
 ## COMMENTS:
