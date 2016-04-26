@@ -8,7 +8,7 @@
   - He considerat que una submission de tipus pregunta és una submissions amb la "url" buida.
 
 
-- 777. Fer llistat de threads
+- 777 Fer llistat de threads
 - 8. Fer llistat de submissions de usuari
 - 9. Implementar que al pujar una submission amb url, es posi automaticament el https:// si escau
 
