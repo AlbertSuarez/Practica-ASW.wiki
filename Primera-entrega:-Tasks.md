@@ -1,14 +1,12 @@
 # TASKS FOR THE NEXT WEEK:
-- 1. Publicació de submissions: Domain + Views (Considerem que hi ha dos tipus de subm: URLs o Preguntes) xx
-- 2. Fer comentaris sobre submissions. ✓✓✓✓✓
-- 3. Votar submissions i comentaris (replies): Domain + Views xxxxx
-- 4. Registre / Login: S'ha de fer respecte gems (Google, Twitter, GitHub...): Domain + Views xxxxx
-- 5. Veure i editar perfils d'usuari: Views xxxxx
-- 6. Llistar submissions de tipus Pregunta (de més recents a més antic): Views xxxxx
+- 1. Publicació de submissions: Domain + Views (Considerem que hi ha dos tipus de subm: URLs o Preguntes) **DONE**
+- 2. Fer comentaris sobre submissions. **DONE**
+- 3. Votar submissions i comentaris (replies): Domain + Views **DONE**
+- 4. Registre / Login: S'ha de fer respecte gems (Google, Twitter, GitHub...): Domain + Views **DONE**
+- 5. Veure i editar perfils d'usuari: Views **DONE**
+- 6. Llistar submissions de tipus Pregunta (de més recents a més antic): Views **DONE**
   - He considerat que una submission de tipus pregunta és una submissions amb la "url" buida.
-
-
-- 777 Fer llistat de threads
+- 7. Fer llistat de threads **DONE**
 - 8. Fer llistat de submissions de usuari
 - 9. Implementar que al pujar una submission amb url, es posi automaticament el https:// si escau
 
