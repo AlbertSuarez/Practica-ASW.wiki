@@ -9,6 +9,7 @@
 - 7. Fer llistat de threads **DONE**
 - 8. Fer llistat de submissions de usuari
 - 9. Implementar que al pujar una submission amb url, es posi automaticament el https:// si escau
+- 10. Bloquejar pagines estil /users o /new...
 
 # REPARTIMENT
 
