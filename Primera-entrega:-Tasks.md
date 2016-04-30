@@ -7,7 +7,7 @@
 - 6. Llistar submissions de tipus Pregunta (de més recents a més antic): Views **DONE**
   - He considerat que una submission de tipus pregunta és una submissions amb la "url" buida.
 - 7. Fer llistat de threads **DONE**
-- 8. Fer llistat de submissions de usuari
+- 8. Fer llistat de submissions de usuari **DONE**
 - 9. Implementar que al pujar una submission amb url, es posi automaticament el https:// si escau
 - 10. Bloquejar pagines estil /users o /new...
 
