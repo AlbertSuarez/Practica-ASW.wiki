@@ -1,3 +1,3 @@
 #Welcome to the Practica-ASW wiki!
 
-[Heroku Web](http://hackersnewss.herokuapp.com/)
+[Heroku Web](http://hackernew.herokuapp.com/)
