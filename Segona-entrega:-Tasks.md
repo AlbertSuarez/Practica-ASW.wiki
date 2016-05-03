@@ -8,6 +8,13 @@
 - Autentificació basat en *api-keys*.
 - Utilitzar [*HAL*](http://stateless.co/hal_specification.html) per referenciar altres objectes donat un objecte.
 
+### Repartiment
+
+- Aleix: 
+- Oriol: 
+- Victor: 
+- Albert: 
+
 ### Que s'ha de lliurar?
 
 - El fitxer /api/api.yaml, amb la documentació feta amb [*Editor Swagger*](http://editor.swagger.io/) de la vostra API.
