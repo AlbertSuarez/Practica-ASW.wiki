@@ -39,3 +39,7 @@ https://richonrails.com/articles/google-authentication-in-ruby-on-rails
 https://github.com/ryanto/acts_as_votable
 
 https://github.com/bouchard/thumbs_up
+
+# HAL
+
+https://github.com/mikekelly/hal_specification/wiki/Libraries
