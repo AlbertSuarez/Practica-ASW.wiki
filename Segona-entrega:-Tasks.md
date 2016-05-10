@@ -8,12 +8,19 @@
 - Autentificació basat en *api-keys*.
 - Utilitzar [*HAL*](http://stateless.co/hal_specification.html) per referenciar altres objectes donat un objecte.
 
+### Hores de treball
+
+- Aleix: 0h
+- Oriol: 2h
+- Victor: 0h
+- Albert: 0h
+
 ### Repartiment
 
-- Aleix: 
-- Oriol: 
-- Victor: 
-- Albert: 
+- Aleix: Submissions
+- Oriol: Comments
+- Victor: Replies
+- Albert: Users
 
 ### Que s'ha de lliurar?
 
