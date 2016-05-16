@@ -12,7 +12,7 @@
 
 - Aleix: 7h
 - Oriol: 8,5h
-- Victor: 7h
+- Victor: 9h
 - Albert: 7h
 
 ### Repartiment
