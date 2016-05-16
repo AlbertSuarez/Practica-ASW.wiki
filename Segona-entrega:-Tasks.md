@@ -10,7 +10,7 @@
 
 ### Hores de treball
 
-- Aleix: 3,5h
+- Aleix: 5h
 - Oriol: 6,5h
 - Victor: 2h
 - Albert: 7h
